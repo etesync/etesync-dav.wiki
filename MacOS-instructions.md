@@ -27,6 +27,8 @@ macOS Mojave (and later) suffers from a bug that enforces the use of SSL, *regar
 
 Instructions differ depending on how you run `etesync-dav`. Most people will just need the first.
 
+**NOTE:** After SSL is enabled you will need to access the webui through `https://` instead of `http://`.
+
 ### Webui
 
 1. Login
