@@ -1,4 +1,4 @@
-# install etesync-dav on Fedora Atomic desktop
+# install etesync‐dav on Fedora Atomic (Silverblue, Kionite, SecureBlue, Bazzite)
 
 These instructions explain how to
 1. download etesync-dav
